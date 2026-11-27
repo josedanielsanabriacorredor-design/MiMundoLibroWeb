@@ -1,0 +1,9 @@
+**EVIDENCIA GA7-220501096-AA2-EV02**
+
+**Proyecto:** MiMundoLibroWeb
+
+**Repositorio GitHub:**
+
+https://github.com/josedanielsanabriacorredor-design/MiMundoLibroWeb
+
+**Descripción:** Aplicación web desarrollada con Java, JSP, Servlets y conexión a base de datos MySQL. Permite consultar y registrar libros mediante formularios web.
